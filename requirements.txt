@@ -1,0 +1,6 @@
+pandas==3.1.2
+matplotlib==3.11.2
+nflreadpy==0.1.5
+jupyter==1.1.1
+xlsxwriter==3.3.5
+pyarrow==26.0.1
