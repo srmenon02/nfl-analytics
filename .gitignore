@@ -1,2 +1,4 @@
 *.env
 nfl-plan.html
+*.DS_Store
+*__pycache__
